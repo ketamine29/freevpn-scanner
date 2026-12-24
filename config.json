@@ -1,7 +1,20 @@
 {
-  "github_queries": ["vless config", "vmess config", "trojan proxy config", "hysteria2 config", "shadowsocks config", "vpn subscription configs"],
-  "max_repositories_per_query": 8,
-  "max_files_per_repository": 35,
-  "max_file_bytes": 750000,
-  "allowed_extensions": [".txt", ".yaml", ".yml", ".json", ".md", ".conf", ".list"]
+  "github": {
+    "api_base": "https://api.github.com",
+    "queries": [
+      "vless://",
+      "vmess://",
+      "trojan://",
+      "hysteria2://",
+      "ss://"
+    ],
+    "max_repositories": 30,
+    "max_files": 60,
+    "max_file_bytes": 1048576,
+    "request_timeout_seconds": 20
+  },
+  "scanner": {
+    "database": "data/scanner.sqlite3",
+    "output_dir": "output"
+  }
 }
