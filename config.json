@@ -1,0 +1,7 @@
+{
+  "github_queries": ["vless config", "vmess config", "trojan proxy config", "hysteria2 config", "shadowsocks config", "vpn subscription configs"],
+  "max_repositories_per_query": 8,
+  "max_files_per_repository": 35,
+  "max_file_bytes": 750000,
+  "allowed_extensions": [".txt", ".yaml", ".yml", ".json", ".md", ".conf", ".list"]
+}
