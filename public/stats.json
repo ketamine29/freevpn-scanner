@@ -1,10 +1,10 @@
 {
-  "total": 638,
+  "total": 1233,
   "by_scheme": {
     "hysteria2": 5,
     "shadowsocks": 143,
     "trojan": 145,
-    "vless": 267,
-    "vmess": 78
+    "vless": 819,
+    "vmess": 121
   }
 }
